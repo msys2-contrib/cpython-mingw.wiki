@@ -2,4 +2,4 @@
 
 ## What is this
 
-A CPython fork that adds support for building CPython using **gcc** or **clang** with **mingw-w64** using the existing autotools based build system.
+A friendly CPython fork that adds support for building CPython using **gcc** or **clang** with **mingw-w64** using the existing autotools based build system.
