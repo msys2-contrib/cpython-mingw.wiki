@@ -21,7 +21,7 @@ git checkout -b mingw-v<version-number> <version-number>
 git push origin wip-mingw-v<version-number>
 git push origin mingw-v<version-number>
 ```
-2. Cherry-Pick all the previous commits from old branch
+2. Switch to wip branch and cherry-pick all the previous commits from old branch
 ```sh
 git cherry-pick v<old-version-number>..mingw-v<old-version-number>
 ```
