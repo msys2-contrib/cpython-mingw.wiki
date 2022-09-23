@@ -7,6 +7,7 @@ A friendly CPython fork that adds support for building CPython using **gcc** or 
 ## Differences between the official CPython build and this
 
 * We provide the `curses` module.
+* When the `MSYSTEM` env var is set and not empty then Python will prefer `/` over `\` as path separator where possible. This leads to better unix path compatibility when relative paths are used.
 
 ## Branches, Maintenance and Support
 
