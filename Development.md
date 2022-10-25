@@ -16,8 +16,8 @@ Here the repository is configured so that
 1. Fetch the tag from the upstream and create a new branch from it and push.
 ```sh
 git fetch upstream v<version-number>
-git checkout -b wip-mingw-v<version-number> <version-number>
-git checkout -b mingw-v<version-number> <version-number>
+git checkout -b wip-mingw-v<version-number> v<version-number>
+git checkout -b mingw-v<version-number> v<version-number>
 git push origin wip-mingw-v<version-number>
 git push origin mingw-v<version-number>
 ```
