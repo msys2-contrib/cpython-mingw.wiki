@@ -34,4 +34,4 @@ git cherry-pick v<old-version-number>..mingw-v<old-version-number>
 
 ## Tips
 
-* If rebuilds with make lead to a segfault, delete `rm pybuilddir.txt` and try again
+* If rebuilds with make lead to a segfault, `rm pybuilddir.txt` and try again
