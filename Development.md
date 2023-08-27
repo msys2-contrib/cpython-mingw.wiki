@@ -31,3 +31,7 @@ git cherry-pick v<old-version-number>..mingw-v<old-version-number>
 6. Merge the PR
 7. Make the new branch `mingw-v<new-version-number>` the default branch
 8. Update the patches in MINGW-packages repo
+
+## Tips
+
+* If rebuilds with make lead to a segfault, delete `rm pybuilddir.txt` and try again
